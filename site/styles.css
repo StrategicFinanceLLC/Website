@@ -94,6 +94,7 @@ a:focus-visible, .button:focus-visible {
   max-width: 22ch;
   margin-bottom: 1.5rem;
 }
+.hero-lede { color: #fff; font-size: 1.2rem; line-height: 1.5; margin: 0 0 0.75rem; max-width: 40rem; }
 .hero-sub { color: #c9cfd8; letter-spacing: 0.03em; margin-bottom: 2rem; }
 
 .button {
