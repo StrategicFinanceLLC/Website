@@ -289,6 +289,7 @@ a:focus-visible, .button:focus-visible {
 .pricing-card ul { margin: 0 0 1.5rem; padding-left: 1.1rem; color: var(--charcoal); flex-grow: 1; }
 .pricing-card ul li + li { margin-top: 0.4rem; }
 .pricing-card .button { align-self: flex-start; }
+.pricing-footnote { font-size: 0.85rem; color: var(--muted); margin: 1.5rem 0 0; }
 .pricing-bridge {
   max-width: 44rem; margin: 2rem 0 0; color: var(--charcoal);
   border-left: 3px solid var(--accent-light); padding-left: 1.25rem; font-style: italic;
